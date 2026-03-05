@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="eu" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IZOT: Baratzea eta Kosmetika</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome ikonoak -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind konfigurazioa -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#d1fae5', 
+                            DEFAULT: '#10b981', 
+                            dark: '#047857', 
+                            accent: '#f59e0b', 
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .bg-hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- HERO SECTION -->
+    <header class="bg-hero min-h-screen flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute top-6 left-6 text-white font-bold text-xl tracking-wider">
+            <i class="fa-solid fa-leaf text-brand-DEFAULT"></i> AGOITZ DBHI
+        </div>
+        
+        <div class="max-w-3xl fade-in">
+            <span class="inline-block py-1 px-3 rounded-full bg-brand-DEFAULT/20 text-brand-light font-semibold text-sm mb-4 border border-brand-DEFAULT/30 backdrop-blur-sm">
+                2026/2027 Ikasturterako Hautazkoa
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                IZOT <br>
+                <span class="text-3xl md:text-5xl font-semibold text-brand-light">"Baratzea eta Kosmetika"</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-stone-200 mb-10 font-light">
+                Eserita egoteaz eta apunteak hartzeaz nekatuta? <br>
+                <strong class="text-white">Sortu, esperimentatu eta eraman etxera.</strong>
+            </p>
+            <a href="#ezagutu" class="inline-block bg-brand-accent hover:bg-yellow-500 text-white font-bold py-4 px-10 rounded-full text-lg transition duration-300 transform hover:scale-105 shadow-lg shadow-brand-accent/30">
+                Ezagutu plana <i class="fa-solid fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        
+        <div class="absolute bottom-10 animate-bounce text-white/50 text-2xl">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- INTRO SECTION -->
+    <section id="ezagutu" class="py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-stone-800">Sekreturik onena</h2>
+            <div class="w-20 h-1 bg-brand-DEFAULT mx-auto rounded-full mb-6"></div>
+            <p class="text-lg text-stone-600 max-w-2xl mx-auto">
+                Izen ofiziala <strong>Ingurumen Zientzien eta Osasun Tailerra</strong> da. Baina konfiantzan, Baratze eta Kosmetika tailerra gara. Eta argi esango dizugu: <span class="bg-brand-light px-2 py-1 rounded text-brand-dark font-semibold">EZ da beharrezkoa zientzietakoa izatea.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in">
+                <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-vial"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Azterketa teorikorik EZ</h3>
+                <p class="text-stone-600">
+                    Ahaztu formulak buruz ikasteaz. Zure nota zure jarreratik, talde-lanetik eta zeure eskuekin sortzen dituzun proiektuetatik aterako da.
+                </p>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in" style="transition-delay: 100ms;">
+                <div class="w-16 h-16 bg-brand-light text-brand-dark rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-pump-soap"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Premium Kosmetika</h3>
+                <p class="text-stone-600">
+                    Dendetan dirutza balio duten xaboiak eta kremak egiten ikasiko duzu, baina askoz merkeago. Osagai naturalekin eta %100 zurea!
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in" style="transition-delay: 200ms;">
+                <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Bizitzarako errezetak</h3>
+                <p class="text-stone-600">
+                    Helduen bizitzan lagunduko dizuten trebetasunak lortuko dituzu (nutrizioa, landareak) eta errezeta guztiak etxera eramango dituzu.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿ES PARA MÍ? SECTION (BASQUE) -->
+    <section class="py-12 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center text-stone-800 fade-in">Niretzat al da?</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+            <!-- Ciencias -->
+            <div class="bg-emerald-50 rounded-3xl p-8 border border-emerald-100 fade-in relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute -right-4 -top-4 text-emerald-200 text-8xl opacity-40"><i class="fa-solid fa-microscope"></i></div>
+                <h3 class="text-2xl font-bold text-emerald-800 mb-4 relative z-10"><i class="fa-solid fa-flask text-emerald-600 mr-2"></i> Zientzietakoa bazara...</h3>
+                <p class="text-emerald-800 relative z-10 text-lg">
+                    Primeran etorriko zaizu laborategian soltura lortzeko. Segurtasunez moldatzen ikasiko duzu, eta horrek abantaila handia emango dizu Batxilergoan, FP-an edo Unibertsitatean.
+                </p>
+            </div>
+            
+            <!-- Letras -->
+            <div class="bg-amber-50 rounded-3xl p-8 border border-amber-100 fade-in relative overflow-hidden shadow-sm hover:shadow-md transition" style="transition-delay: 100ms;">
+                <div class="absolute -right-4 -top-4 text-amber-200 text-8xl opacity-40"><i class="fa-solid fa-palette"></i></div>
+                <h3 class="text-2xl font-bold text-amber-800 mb-4 relative z-10"><i class="fa-solid fa-book-open text-amber-600 mr-2"></i> Letretakoa edo arteetakoa bazara...</h3>
+                <p class="text-amber-800 relative z-10 text-lg">
+                    Nork ez ditu produktu hauek egunero erabiltzen? Hutsetik sortzen ikasiko duzu modu errazean eta <strong>ezagutza tekniko handirik gabe</strong>. Sormena da garrantzitsuena!
+                </p>
+            </div>
+        </div>
+
+        <!-- Banner sorpresa -->
+        <div class="bg-white rounded-3xl shadow-2xl shadow-stone-200/50 border border-stone-100 fade-in max-w-5xl mx-auto flex flex-col md:flex-row overflow-hidden mt-16" style="transition-delay: 200ms;">
+            <div class="md:w-5/12 h-64 md:h-auto relative">
+                <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=800&auto=format&fit=crop" alt="Osagai botanikoak" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+            </div>
+            <div class="md:w-7/12 p-8 md:p-12 flex flex-col justify-center items-center md:items-start text-center md:text-left bg-gradient-to-br from-white to-rose-50/30">
+                <div class="w-16 h-16 bg-rose-100 text-rose-500 rounded-full flex items-center justify-center text-3xl mb-6 shadow-sm">
+                    <i class="fa-solid fa-face-surprise"></i>
+                </div>
+                <h4 class="text-2xl md:text-3xl font-bold text-stone-800 mb-4">Etxean harritu nahi duzu?</h4>
+                <p class="text-stone-600 text-lg leading-relaxed">
+                    Imajina ezazu zeure eskuekin egindako xaboi eta krema naturalekin iristea etxera. Familia zur eta lur utziko duzu <span class="font-semibold italic text-rose-500">(eta ziur aski gehiago eskatuko dizutela!).</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GURE EGUNEROKOTASUNA -->
+    <section class="py-20 bg-stone-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center text-stone-800 fade-in">Gure egunerokotasuna</h2>
+
+            <div class="space-y-20">
+                <!-- Fase 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="https://blog.oxfamintermon.org/wp-content/uploads/2017/10/diy-con-plantas-aromaticas.jpg" alt="Baratzea" class="rounded-3xl shadow-2xl rotate-1 hover:rotate-0 transition duration-500">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-brand-DEFAULT font-bold text-xl mb-2"><i class="fa-solid fa-seedling mr-2"></i> 1. FASEA</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Baratzea</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Kanpora ateratzen gara! Landare aromatikoak eta sendabelarrak landatu, zaindu eta biltzen ditugu. Hemen hasten da magia guztia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="https://pobel.com/img/cms/unnamed%20(2)_1.png" alt="Laborategia" class="rounded-3xl shadow-2xl -rotate-1 hover:rotate-0 transition duration-500 bg-white p-4">
+                    </div>
+                    <div class="w-full md:w-1/2 text-left md:text-right">
+                        <h3 class="text-blue-500 font-bold text-xl mb-2"><i class="fa-solid fa-flask mr-2"></i> 2. FASEA</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Laborategia</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Eskuak lanean! Zer da pH-a? Nola lortzen da esentzia bat? Estrakzioak egingo ditugu eta sortzera jolastuko gara, hanka sartzeko beldurrik gabe.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="flex flex-col md:flex-row items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+                        <img src="https://img.freepik.com/fotos-premium/jabon-hecho-mano-champu-gel-ducha-toalla_116705-588.jpg" alt="Produktuak" class="rounded-2xl shadow-lg mt-8 object-cover h-full">
+                        <img src="https://www.cremas-caseras.es/img/modules/pwcooking/recipes/510.jpg" alt="Krema" class="rounded-2xl shadow-lg object-cover h-full">
+                    </div>
+                    <div class="w-full md:w-1/2 pl-0 md:pl-10 mt-10 md:mt-0">
+                        <h3 class="text-brand-accent font-bold text-xl mb-2"><i class="fa-solid fa-spa mr-2"></i> 3. FASEA</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Zure Produktuak</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Kultura ezberdinetako kosmetika lerro propioa sortuko dugu. Hobby berri bat deskubrituko duzu eta produktu guztiak etxera eramango dituzu.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fase 4 -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="https://cdn.loveandlemons.com/wp-content/uploads/2020/05/labneh.jpg" alt="Labneh" class="rounded-3xl shadow-2xl -rotate-1 hover:rotate-0 transition duration-500">
+                    </div>
+                    <div class="w-full md:w-1/2 text-left md:text-right">
+                        <h3 class="text-amber-500 font-bold text-xl mb-2"><i class="fa-solid fa-cheese mr-2"></i> 4. FASEA</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Elikadura</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Industriak engainatu ez gaitzala ikasiko dugu. Yogurra edo Labneh gazta egingo dugu eta <strong>sukalde molekularra</strong> probatuko dugu: Masterchef estiloko esferifikazioak!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL SECTION -->
+    <section class="py-24 px-4 text-white text-center relative overflow-hidden bg-gradient-to-br from-brand-dark via-emerald-700 to-teal-900">
+        <div class="absolute -top-32 -left-32 w-[500px] h-[500px] bg-yellow-400 rounded-full mix-blend-overlay filter blur-[120px] opacity-70"></div>
+        <div class="absolute -bottom-32 -right-32 w-[500px] h-[500px] bg-rose-500 rounded-full mix-blend-screen filter blur-[130px] opacity-50"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-400 rounded-full mix-blend-overlay filter blur-[150px] opacity-40"></div>
+        
+        <div class="max-w-3xl mx-auto relative z-10 fade-in">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Eskuak zikintzeko prest?</h2>
+            <p class="text-xl text-stone-200 mb-10 font-light">
+                Gogoratu: Berdin dio letretakoa, arteetakoa edo zientzietakoa zaren. Gauza praktikoak ikasi nahi badituzu, hau da zure lekua.
+            </p>
+            <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-8 rounded-3xl inline-block shadow-2xl">
+                <p class="text-lg mb-2">Matrikula orrian, bilatu:</p>
+                <p class="text-3xl font-black text-brand-accent tracking-wider mb-2">IZOT / TCAS</p>
+                <p class="text-sm text-stone-300">(Ingurumen Zientzien eta Osasun Tailerra)</p>
+            </div>
+            
+            <p class="mt-12 text-stone-300 italic">
+                Zalantzarik? Idatzi hona: <a href="mailto:xlizeagurd@educacion.navarra.es" class="text-brand-accent hover:underline font-bold">xlizeagurd@educacion.navarra.es</a>
+            </p>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
