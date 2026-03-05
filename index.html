@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCAS: Huerta y Cosmética</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Configuración de colores de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#d1fae5', // Verde esmeralda muy claro
+                            DEFAULT: '#10b981', // Verde esmeralda
+                            dark: '#047857', // Verde esmeralda oscuro
+                            accent: '#f59e0b', // Ambar/Naranja para contrastar
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Animaciones personalizadas */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Efecto parallax suave para el hero */
+        .bg-hero {
+            /* CAMBIA ESTA IMAGEN: Puedes poner una foto tuya del laboratorio o huerto */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- HERO SECTION -->
+    <header class="bg-hero min-h-screen flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute top-6 left-6 text-white font-bold text-xl tracking-wider">
+            <i class="fa-solid fa-leaf text-brand-DEFAULT"></i> AGOITZ DBHI
+        </div>
+        
+        <div class="max-w-3xl fade-in">
+            <span class="inline-block py-1 px-3 rounded-full bg-brand-DEFAULT/20 text-brand-light font-semibold text-sm mb-4 border border-brand-DEFAULT/30 backdrop-blur-sm">
+                Optativa Curso 2026/2027
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                TCAS <br>
+                <span class="text-3xl md:text-5xl font-semibold text-brand-light">"Huerta y Cosmética"</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-stone-200 mb-10 font-light">
+                ¿Harto/a de estar sentado/a tomando apuntes? <br>
+                <strong class="text-white">Crea, experimenta y llévatelo a casa.</strong>
+            </p>
+            <a href="#descubre" class="inline-block bg-brand-accent hover:bg-yellow-500 text-white font-bold py-4 px-10 rounded-full text-lg transition duration-300 transform hover:scale-105 shadow-lg shadow-brand-accent/30">
+                Descubre el plan <i class="fa-solid fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        
+        <!-- Flecha animada -->
+        <div class="absolute bottom-10 animate-bounce text-white/50 text-2xl">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- INTRO SECTION -->
+    <section id="descubre" class="py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-stone-800">El secreto mejor guardado</h2>
+            <div class="w-20 h-1 bg-brand-DEFAULT mx-auto rounded-full mb-6"></div>
+            <p class="text-lg text-stone-600 max-w-2xl mx-auto">
+                En los papeles se llama <strong>Taller de Ciencias Ambientales y Salud</strong>. Pero en confianza, somos el taller de Huerta y Cosmética. Y te lo decimos desde ya: <span class="bg-brand-light px-2 py-1 rounded text-brand-dark font-semibold">NO hace falta ser de ciencias.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in">
+                <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-vial"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Cero exámenes de hincar codos</h3>
+                <p class="text-stone-600">
+                    Olvídate de memorizar fórmulas. Tu nota sale de tu actitud, del trabajo en equipo y de los productos que crees con tus propias manos.
+                </p>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in" style="transition-delay: 100ms;">
+                <div class="w-16 h-16 bg-brand-light text-brand-dark rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-pump-soap"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Cosmética Premium</h3>
+                <p class="text-stone-600">
+                    Aprende a hacer en casa jabones, cremas y tónicos naturales que en la tienda valen una pasta. ¡Súper barato y 100% tuyo!
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-3xl p-8 shadow-xl shadow-stone-200/50 hover:-translate-y-2 transition duration-300 border border-stone-100 fade-in" style="transition-delay: 200ms;">
+                <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Llévatelo a casa</h3>
+                <p class="text-stone-600">
+                    Saldrás con habilidades que te salvarán la vida adulta (nutrición, plantas) y te llevarás a casa todas las recetas y productos.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿ES PARA MÍ? SECTION -->
+    <section class="py-12 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center text-stone-800 fade-in">¿Y si no se me da bien la química?</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+            <!-- Ciencias -->
+            <div class="bg-emerald-50 rounded-3xl p-8 border border-emerald-100 fade-in relative overflow-hidden shadow-sm hover:shadow-md transition">
+                <div class="absolute -right-4 -top-4 text-emerald-200 text-8xl opacity-40"><i class="fa-solid fa-microscope"></i></div>
+                <h3 class="text-2xl font-bold text-emerald-800 mb-4 relative z-10"><i class="fa-solid fa-flask text-emerald-600 mr-2"></i> Si eres de ciencias...</h3>
+                <p class="text-emerald-800 relative z-10 text-lg">
+                    Te vendrá de lujo para ganar soltura real en el laboratorio. Aprenderás a manejarte con seguridad, algo que te dará muchísima ventaja cuando llegues a Bachillerato, a la FP o a la Universidad.
+                </p>
+            </div>
+            
+            <!-- Letras -->
+            <div class="bg-amber-50 rounded-3xl p-8 border border-amber-100 fade-in relative overflow-hidden shadow-sm hover:shadow-md transition" style="transition-delay: 100ms;">
+                <div class="absolute -right-4 -top-4 text-amber-200 text-8xl opacity-40"><i class="fa-solid fa-palette"></i></div>
+                <h3 class="text-2xl font-bold text-amber-800 mb-4 relative z-10"><i class="fa-solid fa-book-open text-amber-600 mr-2"></i> Si eres de letras o artes...</h3>
+                <p class="text-amber-800 relative z-10 text-lg">
+                    ¿Quién no consume estos productos en su día a día? Aprenderás a crearlos desde cero de forma fácil y <strong>sin conocimientos técnicos excesivos</strong>. ¡Aquí venimos a crear y pasarlo bien!
+                </p>
+            </div>
+        </div>
+
+        <!-- Banner sorpresa (Actualizado con imagen atractiva) -->
+        <div class="bg-white rounded-3xl shadow-2xl shadow-stone-200/50 border border-stone-100 fade-in max-w-5xl mx-auto flex flex-col md:flex-row overflow-hidden mt-16" style="transition-delay: 200ms;">
+            <!-- Mitad Imagen -->
+            <div class="md:w-5/12 h-64 md:h-auto relative">
+                <!-- He puesto una imagen estética de ingredientes botánicos y naturales. Puedes cambiarla si tienes otra. -->
+                <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=800&auto=format&fit=crop" alt="Ingredientes botánicos y cosmética" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+            </div>
+            <!-- Mitad Texto -->
+            <div class="md:w-7/12 p-8 md:p-12 flex flex-col justify-center items-center md:items-start text-center md:text-left bg-gradient-to-br from-white to-rose-50/30">
+                <div class="w-16 h-16 bg-rose-100 text-rose-500 rounded-full flex items-center justify-center text-3xl mb-6 shadow-sm">
+                    <i class="fa-solid fa-face-surprise"></i>
+                </div>
+                <h4 class="text-2xl md:text-3xl font-bold text-stone-800 mb-4">¿Quieres sorprender en tu casa?</h4>
+                <p class="text-stone-600 text-lg leading-relaxed">
+                    Imagínate llegar con jabones, tónicos y cremas hechas con tus propias manos 100% naturales. Vas a dejar a tu familia alucinando <span class="font-semibold italic text-rose-500">(¡y seguro que te pedirán que les hagas más!).</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASO A PASO / GALERÍA MIXTA -->
+    <section class="py-20 bg-stone-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center text-stone-800 fade-in">Nuestro día a día</h2>
+
+            <div class="space-y-20">
+                <!-- Paso 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <!-- CAMBIA ESTA IMAGEN: Pon el enlace de una foto de los alumnos en el huerto -->
+                        <img src="https://blog.oxfamintermon.org/wp-content/uploads/2017/10/diy-con-plantas-aromaticas.jpg" alt="Huerto" class="rounded-3xl shadow-2xl rotate-1 hover:rotate-0 transition duration-500">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-brand-DEFAULT font-bold text-xl mb-2"><i class="fa-solid fa-seedling mr-2"></i> FASE 1</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">La Huerta</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Salimos al aire libre. Plantamos, cuidamos y recolectamos plantas aromáticas y medicinales. Aquí empieza la magia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <!-- CAMBIA ESTA IMAGEN: Pon el enlace de una foto en el laboratorio -->
+                        <img src="https://pobel.com/img/cms/unnamed%20(2)_1.png" alt="Laboratorio" class="rounded-3xl shadow-2xl -rotate-1 hover:rotate-0 transition duration-500 bg-white p-4">
+                    </div>
+                    <div class="w-full md:w-1/2 text-left md:text-right">
+                        <h3 class="text-blue-500 font-bold text-xl mb-2"><i class="fa-solid fa-flask mr-2"></i> FASE 2</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">El Laboratorio</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Nos ponemos manos a la obra. ¿Qué es realmente el pH? ¿Cómo se consigue una esencia pura? Haremos extracciones y jugaremos a crear sin miedo a equivocarnos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="flex flex-col md:flex-row items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+                        <!-- CAMBIA ESTAS IMAGENES: Pon fotos de los jabones o cremas terminados -->
+                        <img src="https://img.freepik.com/fotos-premium/jabon-hecho-mano-champu-gel-ducha-toalla_116705-588.jpg" alt="Línea de productos" class="rounded-2xl shadow-lg mt-8 object-cover h-full">
+                        <img src="https://www.cremas-caseras.es/img/modules/pwcooking/recipes/510.jpg" alt="Crema" class="rounded-2xl shadow-lg object-cover h-full">
+                    </div>
+                    <div class="w-full md:w-1/2 pl-0 md:pl-10 mt-10 md:mt-0">
+                        <h3 class="text-brand-accent font-bold text-xl mb-2"><i class="fa-solid fa-spa mr-2"></i> FASE 3</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Tus Productos</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            Creamos una línea de cosmética basada en diferentes culturas. Descubres un nuevo hobby, aprendes para la vida adulta y, lo mejor: te lo llevas a casa.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-10 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="https://cdn.loveandlemons.com/wp-content/uploads/2020/05/labneh.jpg" alt="Queso Labneh y Alimentación" class="rounded-3xl shadow-2xl -rotate-1 hover:rotate-0 transition duration-500">
+                    </div>
+                    <div class="w-full md:w-1/2 text-left md:text-right">
+                        <h3 class="text-amber-500 font-bold text-xl mb-2"><i class="fa-solid fa-cheese mr-2"></i> FASE 4</h3>
+                        <h4 class="text-4xl font-extrabold mb-4">Alimentación</h4>
+                        <p class="text-lg text-stone-600 mb-6">
+                            ¿Aprendemos a que no nos engañe la industria alimentaria? Mediremos cómo adulteran productos, haremos queso Labneh y... ¿has oído hablar de la <strong>cocina molecular</strong>? ¡Haremos esferificaciones al estilo Masterchef!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL SECTION -->
+    <section class="py-24 px-4 text-white text-center relative overflow-hidden bg-gradient-to-br from-brand-dark via-emerald-700 to-teal-900">
+        <!-- Decoración de fondo (Efecto degradado difuso tipo jabón: verdes, amarillos, rojos) -->
+        <div class="absolute -top-32 -left-32 w-[500px] h-[500px] bg-yellow-400 rounded-full mix-blend-overlay filter blur-[120px] opacity-70"></div>
+        <div class="absolute -bottom-32 -right-32 w-[500px] h-[500px] bg-rose-500 rounded-full mix-blend-screen filter blur-[130px] opacity-50"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-400 rounded-full mix-blend-overlay filter blur-[150px] opacity-40"></div>
+        
+        <div class="max-w-3xl mx-auto relative z-10 fade-in">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">¿Preparado/a para mancharte las manos?</h2>
+            <p class="text-xl text-stone-200 mb-10 font-light">
+                Recuerda: No importa si eres de letras, de artes o de ciencias. Si quieres pasarlo bien y aprender cosas útiles, este es tu sitio.
+            </p>
+            <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-8 rounded-3xl inline-block shadow-2xl">
+                <p class="text-lg mb-2">En la hoja de matrícula, busca:</p>
+                <p class="text-3xl font-black text-brand-accent tracking-wider mb-2">TCAS / IZOT</p>
+                <p class="text-sm text-stone-300">(Taller de Ciencias Ambientales y Salud)</p>
+            </div>
+            
+            <p class="mt-12 text-stone-300 italic">
+                ¿Dudas? Escríbeme a: <a href="mailto:xlizeagurd@educacion.navarra.es" class="text-brand-accent hover:underline font-bold">xlizeagurd@educacion.navarra.es</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Script para las animaciones al hacer scroll -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
